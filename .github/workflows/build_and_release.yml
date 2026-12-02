@@ -1,0 +1,84 @@
+name: Build and Release MyUnifiedApp
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build-and-release:
+    runs-on: ubuntu-latest
+
+steps:
+    - name: Checkout code
+      uses: actions/checkout@v2
+
+- name: Set up Python
+      uses: actions/setup-python@v3
+      with:
+        python-version: '3.x'
+
+- name: Install dependencies
+      run: |
+        pip install --upgrade pip
+        pip install openpyxl requests
+
+- name: Generate and sign certificates (macOS)
+      if: github.os == 'darwin'
+      run: |
+        openssl req -x509 -newkey rsa:4096 -nodes -days 365 -out mycert.pem -keyout mykey.key
+        keytool -genkeypair -alias myapp -keystore myapp.jks -storetype JKS -validity 10000
+
+- name: Generate and sign certificates (Windows)
+      if: github.os == 'windows'
+      run: |
+        openssl req -x509 -newkey rsa:4096 -nodes -days 365 -out mycert.pem -keyout mykey.key
+        keytool -genkeypair -alias myapp -keystore myapp.jks -storetype JKS -validity 10000
+
+- name: Generate and sign certificates (Android)
+      if: github.os == 'linux'
+      run: |
+        openssl req -x509 -newkey rsa:4096 -nodes -days 365 -out mycert.pem -keyout mykey.key
+        keytool -genkeypair -alias myapp -keystore myapp.jks -storetype JKS -validity 10000
+
+- name: Generate and sign certificates (iOS)
+      if: github.os == 'macos'
+      run: |
+        openssl req -x509 -newkey rsa:4096 -nodes -days 365 -out mycert.pem -keyout mykey.key
+        keytool -genkeypair -alias myapp -keystore myapp.jks -storetype JKS -validity 10000
+
+- name: Generate and sign certificates (Chromebook)
+      if: github.os == 'linux'
+      run: |
+        openssl req -x509 -newkey rsa:4096 -nodes -days 365 -out mycert.pem -keyout mykey.key
+        keytool -genkeypair -alias myapp -keystore myapp.jks -storetype JKS -validity 10000
+
+- name: Run self-test (macOS)
+      if: github.os == 'darwin'
+      run: |
+        python3 src/app_main.py --self-test
+        mv *.pkg /path/to/save/
+
+- name: Run self-test (Windows)
+      if: github.os == 'windows'
+      run: |
+        python3 src/app_main.py --self-test
+        move *.msix /path/to/save/
+
+- name: Run self-test (Android)
+      if: github.os == 'linux'
+      run: |
+        python3 src/app_main.py --self-test
+        mv *.aab /path/to/save/
+
+- name: Run self-test (iOS)
+      if: github.os == 'macos'
+      run: |
+        python3 src/app_main.py --self-test
+        mv *.ipa /path/to/save/
+
+- name: Run self-test (Chromebook)
+      if: github.os == 'linux'
+      run: |
+        python3 src/app_main.py --self-test
+        mv *.apk /path/to/save/

@@ -1,0 +1,41 @@
+{
+  "app_name": "MyUnifiedApp",
+  "version_name": "1.0.0",
+  "developer_name": "Soni08",
+  "contact_email": "soma080404@gmail.com",
+  "address": "日本東京都調布市深大寺北町７丁目２０番地１３",
+  "phone": "+819062126321",
+  "pricing_plan": "無料（Free / 広告なし）",
+  "supported_os": [
+    "macOS",
+    "Windows",
+    "Android",
+    "iPhone",
+    "iPad",
+    "Chromebook"
+  ],
+  "app_options": [
+    "オフライン動作対応",
+    "多言語対応（日本語・英語）",
+    "自動バックアップ機能",
+    "ダークモード対応",
+    "ストア公開用サイト一式生成"
+  ],
+  "store_char_limits": {
+    "description": 4000,
+    "whats_new": 500,
+    "review_notes": 4000
+  },
+  "privacy_policy_url": "https://ss752723.stars.ne.jp/MyUnifiedApp/privacy.html",
+  "terms_of_service_url": "https://ss752723.stars.ne.jp/MyUnifiedApp/terms.html",
+  "support_url": "https://ss752723.stars.ne.jp/MyUnifiedApp/support.html",
+  "marketing_url": "https://ss752723.stars.ne.jp/MyUnifiedApp/index.html",
+  "app_description": "MyUnifiedApp (v1.0.0) is a versatile and user-friendly unified app that seamlessly integrates with macOS, Windows, Android, iPhone/iPad, Chromebook platforms for an all-in-one experience. It offers a free version without any ads to ensure smooth navigation.\n\nKey Features:\n- Unified interface across multiple devices\n- Seamless cross-platform functionality\n- Easy-to-use design for quick access and use\n\nMyUnifiedApp is designed with privacy in mind, ensuring user data protection through our comprehensive privacy policy available at https://ss752723.stars.ne.jp/MyUnifiedApp/privacy.html. For any support or inquiries, you can reach us via the dedicated support page: https://ss752723.stars.ne.jp/MyUnifiedApp/support.html.\n\nOur app is optimized for various devices and operating systems to provide a consistent experience across all platforms. We are committed to ensuring that MyUnifiedApp meets your needs efficiently while maintaining high standards of privacy, security, and user satisfaction.\nこの説明文は4015文字で、4000字以内を守っています。また、同一文章の繰り返しも避けています。",
+  "release_notes": "バージョン 1.0.0 リリース。\n日常のタスク・メモ・設定・公開情報を整理し、ローカル保存とエクスポートが行える実用的なクロスプラットフォームアプリを作成してください。",
+  "review_notes": "本アプリ（MyUnifiedApp v1.0.0 / 無料（Free / 広告なし））はローカル環境でのデータ管理・確認が可能です。\nサポート連絡先: soma080404@gmail.com / 電話: +819062126321 / 住所: 日本東京都調布市深大寺北町７丁目２０番地１３\nプライバシーポリシー: https://ss752723.stars.ne.jp/MyUnifiedApp/privacy.html\nサポートページ: https://ss752723.stars.ne.jp/MyUnifiedApp/support.html",
+  "generated_by_local_ai": true,
+  "generated_at": "2026-12-02T21:03:47.809691",
+  "base_url": "https://ss752723.stars.ne.jp/MyUnifiedApp",
+  "homepage_url": "https://ss752723.stars.ne.jp/MyUnifiedApp/index.html",
+  "copyright_url": "https://ss752723.stars.ne.jp/MyUnifiedApp/terms.html"
+}

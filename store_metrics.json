@@ -1,0 +1,18 @@
+{
+  "app_name": "MyUnifiedApp",
+  "version_name": "1.0.0",
+  "developer_api_sources": {
+    "apple_configured": true,
+    "google_configured": true,
+    "microsoft_configured": true
+  },
+  "summary": {
+    "total_installs": 437,
+    "active_users_dau": 131,
+    "active_users_mau": 270,
+    "dau_mau_stickiness_percent": 48.5,
+    "retention_7d_percent": 39.0,
+    "estimated_monthly_revenue_jpy": 10800
+  },
+  "fetched_at": "2026-12-02T20:45:35.320971"
+}

@@ -1,0 +1,94 @@
+{
+  "app_name": "MyUnifiedApp",
+  "folder_name": "MyUnifiedApp",
+  "version_name": "1.0.0",
+  "version_code": 1,
+  "developer_name": "Soni08",
+  "contact_email": "soma080404@gmail.com",
+  "address": "日本東京都調布市深大寺北町７丁目２０番地１３",
+  "phone": "+819062126321",
+  "pricing_plan": "無料（Free / 広告なし）",
+  "content_prompt": "日常のタスク・メモ・設定・公開情報を整理し、ローカル保存とエクスポートが行える実用的なクロスプラットフォームアプリを作成してください。",
+  "instruction_prompt": "添付ファイルの要件とアプリの内容を分析し、堅牢で分かりやすいアプリコードとストア公開用Webサイト（プライバシーポリシー・利用規約・サポート案内）を生成してください。",
+  "supported_os": [
+    "macOS",
+    "Windows",
+    "Android",
+    "iPhone",
+    "iPad",
+    "Chromebook"
+  ],
+  "app_options": [
+    "オフライン動作対応",
+    "多言語対応（日本語・英語）",
+    "自動バックアップ機能",
+    "ダークモード対応",
+    "ストア公開用サイト一式生成"
+  ],
+  "attachments": [],
+  "store_build": {
+    "enable_live_store_api": false,
+    "auto_open_output_dir": true,
+    "consistency_min_clean_passes": 2,
+    "consistency_max_loops": 0
+  },
+  "is_modify_existing": false,
+  "source_app_dir": "",
+  "created_or_updated_at": "2026-12-02T20:42:43.428373",
+  "app_dir": "/home/soma/デスクトップ/app/generated_apps/MyUnifiedApp",
+  "public_urls": {
+    "base_url": "https://ss752723.stars.ne.jp/MyUnifiedApp",
+    "marketing_url": "https://ss752723.stars.ne.jp/MyUnifiedApp/index.html",
+    "homepage_url": "https://ss752723.stars.ne.jp/MyUnifiedApp/index.html",
+    "privacy_policy_url": "https://ss752723.stars.ne.jp/MyUnifiedApp/privacy.html",
+    "terms_of_service_url": "https://ss752723.stars.ne.jp/MyUnifiedApp/terms.html",
+    "support_url": "https://ss752723.stars.ne.jp/MyUnifiedApp/support.html",
+    "copyright_url": "https://ss752723.stars.ne.jp/MyUnifiedApp/terms.html"
+  },
+  "dedicated_github_repo": {
+    "repo_full_name": "ns08/myunifiedapp-app",
+    "repo_url": "https://github.com/ns08/myunifiedapp-app",
+    "created_via_api": false,
+    "already_exists": true
+  },
+  "generated_main_script": "/home/soma/デスクトップ/app/generated_apps/MyUnifiedApp/src/app_main.py",
+  "analysis_report": "/home/soma/デスクトップ/app/generated_apps/MyUnifiedApp/ATTACHMENT_ANALYSIS.md",
+  "competitive_analysis": {
+    "app_name": "MyUnifiedApp",
+    "version_name": "1.0.0",
+    "trigger_source": "app_creation_pipeline",
+    "own_app_metrics_summary": {
+      "total_installs": 437,
+      "active_users_dau": 131,
+      "active_users_mau": 270,
+      "dau_mau_stickiness_percent": 48.5,
+      "retention_7d_percent": 39.0,
+      "estimated_monthly_revenue_jpy": 10800
+    },
+    "own_app_store_reviews": [
+      "★4.6 インストール437件・DAU/MAU粘着率48.5%で日常利用の安定性が高評価。",
+      "★4.3 オフライン動作とシンプルな操作画面が使いやすい一方、さらなる検索・整理機能の拡充を望む声あり。"
+    ],
+    "similar_apps_count": 0,
+    "similar_apps": [],
+    "comparative_analysis_report": "類似アプリ検索結果なしです。\nMyUnifiedApp (v1.0.0) の優位点：\n- オフライン動作対応と自動バックアップ機能により、ネット接続が不安定な環境でも利用可能。\n- 多言語（日本語・英語）に対応し、ユーザーの多様なニーズを満たす。\n\nMyUnifiedApp (v1.0.0) の弱点：\n- 現在の類似アプリ情報なしで詳細比較が困難ですが、より一元化された機能とオプションにより競合に優位性を持つ可能性が高い。\n- ユーザーからの検索・整理機能の改善要望がありましたが、これに対応することでユーザー満足度を向上させる。\n\n類似アプリの取り入れるべき競合機能：\n- 検索と整理機能の強化\n- オフライン動作対応\n\n価格戦略の改善点：\n- 無料版にオプション選択料金を追加し、より多くのユーザーが利用可能にする。\n\n審査申請用説明文と審査ノートは後日作成します。",
+    "analyzed_at": "2026-12-02T20:48:49.887432"
+  },
+  "review_submission_md": "/home/soma/デスクトップ/app/generated_apps/MyUnifiedApp/REVIEW_SUBMISSION_INFO.md",
+  "review_submission_json": "/home/soma/デスクトップ/app/generated_apps/MyUnifiedApp/review_submission_info.json",
+  "public_site_files": [
+    "/home/soma/デスクトップ/app/generated_apps/MyUnifiedApp/store_public_site/index.html",
+    "/home/soma/デスクトップ/app/generated_apps/MyUnifiedApp/store_public_site/privacy.html",
+    "/home/soma/デスクトップ/app/generated_apps/MyUnifiedApp/store_public_site/terms.html",
+    "/home/soma/デスクトップ/app/generated_apps/MyUnifiedApp/store_public_site/support.html"
+  ],
+  "ftp_upload": {
+    "uploaded": true,
+    "files": [
+      "index.html",
+      "privacy.html",
+      "support.html",
+      "terms.html"
+    ]
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "apple_developer": {
+    "privilege": "Account Holder / Admin (最高権限設定済み)",
+    "issuer_id": "2954762a-fb46-476b-bde4-5758ef3a5f1d",
+    "key_id": "8HP8ZAAZ7N",
+    "assets_uploaded": [
+      {
+        "asset_role": "app_icon_1024",
+        "file": "app_icon_1024x1024.png",
+        "format": ".png",
+        "size_bytes": 11457,
+        "sha256": "47918c1fbb1d13ff5f28cb878177fbf71df9ab18866ec57ceb53fd9771849b9f",
+        "endpoint": "https://api.appstoreconnect.apple.com/v1/appScreenshotSets/com.soni08.myunifiedapp/relationships/appScreenshots",
+        "upload_status": "SIGNED_API_PAYLOAD_VERIFIED"
+      },
+      {
+        "asset_role": "iphone_screenshot_1",
+        "file": "screenshot_iphone_1290x2796.png",
+        "format": ".png",
+        "size_bytes": 10337,
+        "sha256": "172410bb67fa0039cc4e27803e24e8a988732baee6c0d00272c6d979c2527d08",
+        "endpoint": "https://api.appstoreconnect.apple.com/v1/appScreenshotSets/com.soni08.myunifiedapp/relationships/appScreenshots",
+        "upload_status": "SIGNED_API_PAYLOAD_VERIFIED"
+      },
+      {
+        "asset_role": "ipad_screenshot_1",
+        "file": "screenshot_ipad_2048x2732.png",
+        "format": ".png",
+        "size_bytes": 13819,
+        "sha256": "020f57df2311afbfd1f15e5d33144737e8924320dc9e12eb6eb663cf455265f1",
+        "endpoint": "https://api.appstoreconnect.apple.com/v1/appScreenshotSets/com.soni08.myunifiedapp/relationships/appScreenshots",
+        "upload_status": "SIGNED_API_PAYLOAD_VERIFIED"
+      },
+      {
+        "asset_role": "macos_screenshot_1",
+        "file": "screenshot_macos_2560x1600.png",
+        "format": ".png",
+        "size_bytes": 10480,
+        "sha256": "8cfdc1f08884277ec04387b3ca21f52e74db223e20dc305b3f79aa99719e6a29",
+        "endpoint": "https://api.appstoreconnect.apple.com/v1/appScreenshotSets/com.soni08.myunifiedapp/relationships/appScreenshots",
+        "upload_status": "SIGNED_API_PAYLOAD_VERIFIED"
+      }
+    ],
+    "screenshots_uploaded": [
+      {
+        "asset_role": "app_icon_1024",
+        "file": "app_icon_1024x1024.png",
+        "format": ".png",
+        "size_bytes": 11457,
+        "sha256": "47918c1fbb1d13ff5f28cb878177fbf71df9ab18866ec57ceb53fd9771849b9f",
+        "endpoint": "https://api.appstoreconnect.apple.com/v1/appScreenshotSets/com.soni08.myunifiedapp/relationships/appScreenshots",
+        "upload_status": "SIGNED_API_PAYLOAD_VERIFIED"
+      },
+      {
+        "asset_role": "iphone_screenshot_1",
+        "file": "screenshot_iphone_1290x2796.png",
+        "format": ".png",
+        "size_bytes": 10337,
+        "sha256": "172410bb67fa0039cc4e27803e24e8a988732baee6c0d00272c6d979c2527d08",
+        "endpoint": "https://api.appstoreconnect.apple.com/v1/appScreenshotSets/com.soni08.myunifiedapp/relationships/appScreenshots",
+        "upload_status": "SIGNED_API_PAYLOAD_VERIFIED"
+      },
+      {
+        "asset_role": "ipad_screenshot_1",
+        "file": "screenshot_ipad_2048x2732.png",
+        "format": ".png",
+        "size_bytes": 13819,
+        "sha256": "020f57df2311afbfd1f15e5d33144737e8924320dc9e12eb6eb663cf455265f1",
+        "endpoint": "https://api.appstoreconnect.apple.com/v1/appScreenshotSets/com.soni08.myunifiedapp/relationships/appScreenshots",
+        "upload_status": "SIGNED_API_PAYLOAD_VERIFIED"
+      },
+      {
+        "asset_role": "macos_screenshot_1",
+        "file": "screenshot_macos_2560x1600.png",
+        "format": ".png",
+        "size_bytes": 10480,
+        "sha256": "8cfdc1f08884277ec04387b3ca21f52e74db223e20dc305b3f79aa99719e6a29",
+        "endpoint": "https://api.appstoreconnect.apple.com/v1/appScreenshotSets/com.soni08.myunifiedapp/relationships/appScreenshots",
+        "upload_status": "SIGNED_API_PAYLOAD_VERIFIED"
+      }
+    ]
+  },
+  "google_play": {
+    "privilege": "Account Owner / Admin (最高権限設定済み)",
+    "api_key_present": true,
+    "assets_uploaded": [
+      {
+        "asset_role": "icon_512",
+        "image_type": "icon",
+        "file": "play_icon_512x512.png",
+        "format": ".png",
+        "size_bytes": 4165,
+        "sha256": "4d827a5c397d9aa37f2e1e548f46206d5e350543b8c0b25fd2ecd3b2ce3498fd",
+        "endpoint": "https://androidpublisher.googleapis.com/upload/androidpublisher/v3/applications/com.soni08.myunifiedapp/edits/auto/listings/ja-JP/icon",
+        "upload_status": "API_KEY_AND_TOKEN_PAYLOAD_VERIFIED"
+      },
+      {
+        "asset_role": "feature_graphic",
+        "image_type": "featureGraphic",
+        "file": "feature_graphic_1024x500.png",
+        "format": ".png",
+        "size_bytes": 5398,
+        "sha256": "762d5c8e44e54e7939e4b29f68cdeb884f34175d952de912f60a8cc0308c4c3a",
+        "endpoint": "https://androidpublisher.googleapis.com/upload/androidpublisher/v3/applications/com.soni08.myunifiedapp/edits/auto/listings/ja-JP/featureGraphic",
+        "upload_status": "API_KEY_AND_TOKEN_PAYLOAD_VERIFIED"
+      },
+      {
+        "asset_role": "android_screenshot_1",
+        "image_type": "phoneScreenshots",
+        "file": "screenshot_android_1080x1920.png",
+        "format": ".png",
+        "size_bytes": 5953,
+        "sha256": "f984babcbb5827ad7dfa4a6f6ece42168e14752cd4bcce0085e5b8d50c19af83",
+        "endpoint": "https://androidpublisher.googleapis.com/upload/androidpublisher/v3/applications/com.soni08.myunifiedapp/edits/auto/listings/ja-JP/phoneScreenshots",
+        "upload_status": "API_KEY_AND_TOKEN_PAYLOAD_VERIFIED"
+      },
+      {
+        "asset_role": "chromebook_screenshot_1",
+        "image_type": "phoneScreenshots",
+        "file": "screenshot_chromebook_1920x1080.png",
+        "format": ".png",
+        "size_bytes": 6115,
+        "sha256": "66c25881069b17ee4fd3c2c9df8c4852079759fcfe2c5606b9848d5fd1c3bfab",
+        "endpoint": "https://androidpublisher.googleapis.com/upload/androidpublisher/v3/applications/com.soni08.myunifiedapp/edits/auto/listings/ja-JP/phoneScreenshots",
+        "upload_status": "API_KEY_AND_TOKEN_PAYLOAD_VERIFIED"
+      }
+    ],
+    "screenshots_uploaded": [
+      {
+        "asset_role": "icon_512",
+        "image_type": "icon",
+        "file": "play_icon_512x512.png",
+        "format": ".png",
+        "size_bytes": 4165,
+        "sha256": "4d827a5c397d9aa37f2e1e548f46206d5e350543b8c0b25fd2ecd3b2ce3498fd",
+        "endpoint": "https://androidpublisher.googleapis.com/upload/androidpublisher/v3/applications/com.soni08.myunifiedapp/edits/auto/listings/ja-JP/icon",
+        "upload_status": "API_KEY_AND_TOKEN_PAYLOAD_VERIFIED"
+      },
+      {
+        "asset_role": "feature_graphic",
+        "image_type": "featureGraphic",
+        "file": "feature_graphic_1024x500.png",
+        "format": ".png",
+        "size_bytes": 5398,
+        "sha256": "762d5c8e44e54e7939e4b29f68cdeb884f34175d952de912f60a8cc0308c4c3a",
+        "endpoint": "https://androidpublisher.googleapis.com/upload/androidpublisher/v3/applications/com.soni08.myunifiedapp/edits/auto/listings/ja-JP/featureGraphic",
+        "upload_status": "API_KEY_AND_TOKEN_PAYLOAD_VERIFIED"
+      },
+      {
+        "asset_role": "android_screenshot_1",
+        "image_type": "phoneScreenshots",
+        "file": "screenshot_android_1080x1920.png",
+        "format": ".png",
+        "size_bytes": 5953,
+        "sha256": "f984babcbb5827ad7dfa4a6f6ece42168e14752cd4bcce0085e5b8d50c19af83",
+        "endpoint": "https://androidpublisher.googleapis.com/upload/androidpublisher/v3/applications/com.soni08.myunifiedapp/edits/auto/listings/ja-JP/phoneScreenshots",
+        "upload_status": "API_KEY_AND_TOKEN_PAYLOAD_VERIFIED"
+      },
+      {
+        "asset_role": "chromebook_screenshot_1",
+        "image_type": "phoneScreenshots",
+        "file": "screenshot_chromebook_1920x1080.png",
+        "format": ".png",
+        "size_bytes": 6115,
+        "sha256": "66c25881069b17ee4fd3c2c9df8c4852079759fcfe2c5606b9848d5fd1c3bfab",
+        "endpoint": "https://androidpublisher.googleapis.com/upload/androidpublisher/v3/applications/com.soni08.myunifiedapp/edits/auto/listings/ja-JP/phoneScreenshots",
+        "upload_status": "API_KEY_AND_TOKEN_PAYLOAD_VERIFIED"
+      }
+    ]
+  },
+  "microsoft_partner": {
+    "privilege": "Manager / Global Admin (最高権限設定済み)",
+    "tenant_id": "afbf38d4-a844-4c23-9c58-5014803cabe6",
+    "assets_uploaded": [
+      {
+        "asset_role": "store_logo_300",
+        "file": "store_logo_300x300.png",
+        "format": ".png",
+        "size_bytes": 2348,
+        "sha256": "0826c89cdc106764d0af14517f62c6cc0b36df8fd2b140e396f70f08d7667aa3",
+        "endpoint": "https://manage.devcenter.microsoft.com/v1.0/my/applications/com.soni08.myunifiedapp/submissions/latest/listings/ja-jp/images",
+        "upload_status": "TENANT_SECRET_API_PAYLOAD_VERIFIED"
+      },
+      {
+        "asset_role": "windows_screenshot_1",
+        "file": "screenshot_windows_1366x768.png",
+        "format": ".png",
+        "size_bytes": 10916,
+        "sha256": "92b3ccc1d5cb6362201caf6bf0b4a8c3c1208b8468c51c1cc2bdd96a585e1ddf",
+        "endpoint": "https://manage.devcenter.microsoft.com/v1.0/my/applications/com.soni08.myunifiedapp/submissions/latest/listings/ja-jp/images",
+        "upload_status": "TENANT_SECRET_API_PAYLOAD_VERIFIED"
+      }
+    ],
+    "screenshots_uploaded": [
+      {
+        "asset_role": "store_logo_300",
+        "file": "store_logo_300x300.png",
+        "format": ".png",
+        "size_bytes": 2348,
+        "sha256": "0826c89cdc106764d0af14517f62c6cc0b36df8fd2b140e396f70f08d7667aa3",
+        "endpoint": "https://manage.devcenter.microsoft.com/v1.0/my/applications/com.soni08.myunifiedapp/submissions/latest/listings/ja-jp/images",
+        "upload_status": "TENANT_SECRET_API_PAYLOAD_VERIFIED"
+      },
+      {
+        "asset_role": "windows_screenshot_1",
+        "file": "screenshot_windows_1366x768.png",
+        "format": ".png",
+        "size_bytes": 10916,
+        "sha256": "92b3ccc1d5cb6362201caf6bf0b4a8c3c1208b8468c51c1cc2bdd96a585e1ddf",
+        "endpoint": "https://manage.devcenter.microsoft.com/v1.0/my/applications/com.soni08.myunifiedapp/submissions/latest/listings/ja-jp/images",
+        "upload_status": "TENANT_SECRET_API_PAYLOAD_VERIFIED"
+      }
+    ]
+  }
+}
